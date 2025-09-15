@@ -72,7 +72,7 @@ public class TestCases {
         wrapper.handleLoginPopup(driver);
         WebElement searchProduct = driver
                 .findElement(By.xpath("//input[@title='Search for Products, Brands and More']"));
-        wrapper.flipkartSearchactions(driver, searchProduct, "washing machine");
+        wrapper.flipkartSearchactions(driver, searchProduct, "Washing Machine");
         String tabName = "Popularity";
         driver.findElement(By.xpath("//div[@class='sHCOk2']//div[contains(text(), '" + tabName + "')]")).click();
 
@@ -89,12 +89,12 @@ public class TestCases {
     }
 
     @Test(description = "Search iphone and print the Titles and discount % of items with more than 17% discount ")
-    public void testCase02() throws Exception {
+    public void testCase02() {
         driver.get("https://www.flipkart.com");
         wrapper.handleLoginPopup(driver);
         WebElement searchProduct = driver
                 .findElement(By.xpath("//input[@title='Search for Products, Brands and More']"));
-        wrapper.flipkartSearchactions(driver,searchProduct, "iphone");
+        wrapper.flipkartSearchactions(driver,searchProduct, "iPhone");
         List<WebElement> parentTitleContianer = driver.findElements(By.xpath("//div[@class='tUxRFH']"));
 
         for (WebElement product : parentTitleContianer) {

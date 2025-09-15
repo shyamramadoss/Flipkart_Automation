@@ -15,6 +15,7 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import java.time.Duration;
+import org.openqa.selenium.JavascriptExecutor;
 
 public class Wrappers {
     /*
@@ -45,7 +46,8 @@ public class Wrappers {
             System.out.println("Login popup handled successfully.");
 
             // Wait for the popup overlay to disappear before continuing
-            wait.until(ExpectedConditions.invisibilityOfElementLocated(By.xpath("//span[text()='✕']")));
+            wait.until(ExpectedConditions.invisibilityOfElementLocated(By.xpath("//div[@class='_3skCyB']")));
+            wait.until(ExpectedConditions.invisibilityOfElementLocated(By.xpath("//div[@class='_23axDd']")));
             ////div[@class='_23axDd']
 
         } catch (Exception e) {
